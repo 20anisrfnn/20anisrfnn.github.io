@@ -27,7 +27,7 @@ const M={
 <div class="me"><div class="ph face"><img src="img/anis.jpg" alt="Anis Salsabila Arifin"></div>
 <div><h3 class="n">ANIS SALSABILA ARIFIN</h3>
 <p class="just">A passionate marine-environmental analyst who enjoys learning new things, specializing in coastal modeling, spatial analysis, met-ocean data processing, mangrove ecosystem and environmental impact assessment. She’s eager to combine cross-disciplinary expertise with her oceanography background to create impactful solutions. She aspires to build a career in the marine-environmental research and policy sector.</p>
-<div class="cvs"><a class="btn" id="cv" href="#about">DOWNLOAD MY ATS CV <svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 16v5h18v-5"/></svg></a>${CV_EUROPASS?`<a class="btn" id="cv2" href="${CV_EUROPASS}" download>DOWNLOAD MY EUROPASS CV <svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 16v5h18v-5"/></svg></a>`:""}</div><p id="cv-note" role="status" hidden></p></div>
+<div class="cvs"><a class="btn" id="cv" href="#about">DOWNLOAD MY ATS CV <svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 16v5h18v-5"/></svg></a><a class="btn" id="cv2" href="${CV_EUROPASS}" download>DOWNLOAD MY EUROPASS CV <svg viewBox="0 0 24 24"><path d="M12 3v12M6 10l6 6 6-6M3 16v5h18v-5"/></svg></a></div><p id="cv-note" role="status" hidden></p></div>
 <div class="side"><div class="interest gl"><h3><img src="${SVG.globe}" alt=""><span>Research Interest</span></h3><p class="just">Combining nature-based approach and numerical modeling to strengthen coastal resilience under extreme events and climate change.</p></div>
 <div class="lang"><h3 class="bar">LANGUAGE</h3><ul><li class="gl">Indonesian (Native)</li><li class="gl"><button data-src="img/w-ielts.jpg" data-cap="IELTS certificate">English (IELTS Band 7.5/ CEFR C1) <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4v16h16v-6M14 3h7v7M21 3 11 13"/></svg></button></li></ul></div></div></div>
 </section>
@@ -98,6 +98,9 @@ const build=()=>{V=M;slider?.();$('app').innerHTML=V.page();
  $('acts').addEventListener('click',e=>{const r=e.target.closest('.row');if(!r||String(getSelection()))return;const li=r.parentNode,o=li.classList.toggle('open');r.querySelector('h3 button').setAttribute('aria-expanded',o);});
  document.querySelectorAll('.mail').forEach(a=>a.href='mailto:'+EMAIL+(a.id==='touch'?'?subject='+encodeURIComponent('Project inquiry'):''));
  $('cv').href=CV_URL;$('cv').download=CV_URL.split('/').pop();
+ // Europass: diunduh kalau filenya ada, kalau belum ada muncul keterangan (bukan halaman 404)
+ $('cv2').onclick=async e=>{e.preventDefault();const n=$('cv-note');n.hidden=true;let ok=false;try{ok=(await fetch(CV_EUROPASS,{method:'HEAD',cache:'no-store'})).ok}catch{}
+  if(ok){const a=document.createElement('a');a.href=CV_EUROPASS;a.download=CV_EUROPASS.split('/').pop();document.body.append(a);a.click();a.remove()}else{n.textContent='Europass CV will be available soon.';n.hidden=false}};
  $('cv').onclick=async e=>{if(!window.claude?.use)return;e.preventDefault();const note=t=>{$('cv-note').hidden=false;$('cv-note').textContent=t};
   if(!dl){note('Downloads are not available in this preview.');return}
   try{const r=await fetch(CV_URL);if(!r.ok)throw 0;await dl.save({filename:$('cv').download,data:await r.blob()})}catch{note('The CV was not downloaded. Please try again.')}};

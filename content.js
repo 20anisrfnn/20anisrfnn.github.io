@@ -5,7 +5,7 @@
    ============================================================ */
 const EMAIL  = 'anisrfinn@gmail.com';
 const CV_URL = 'files/CV-Anis-Salsabila-Arifin.pdf';
-const CV_EUROPASS = '';   // isi 'files/CV-Europass-Anis-Salsabila-Arifin.pdf' setelah filenya ada di folder files; kosong = tombol tidak tampil
+const CV_EUROPASS = 'files/CV-Europass-Anis-Salsabila-Arifin.pdf';   // taruh PDF Europass di folder files dengan nama persis ini
 const STORY  = '';   // isi kotak "Background story" (di desain Canva masih kosong)
 
 const EXPERIENCE = [
@@ -57,8 +57,8 @@ const PROJECTS = [
       'Mapped inundated areas and affected villages under historical and hypothetical tsunami scenarios using ArcGIS and QGIS.'],
     skills: ['Numerical Modeling', 'Spatial Analysis', 'Research Reporting', 'Science Communication'],
     tools: ['COMCOT', 'Matlab', 'ArcGIS', 'Global Mapper', 'QGIS', 'Ms Excel', 'Canva'],
-    media: [['w-abs-tsunami.jpg', 'Thesis abstract', [693, 85, 1029, 519], 1], ['w-tsunami.mp4', 'Worst case scenario (Mw = 8.8)', [1052, 174, 1386, 329], 1], ['w-scenario.jpg', 'Inundation by scenario', [1036, 337, 1410, 420], 1],
-      ['w-villages.jpg', '10 Villages with the Largest Inundation Areas', [1036, 455, 1410, 677], 1], ['w-inundation.jpg', 'Tsunami inundation map in Cilacap Regency', [693, 527, 1029, 765], 1]],
+    media: [['w-abs-tsunami.jpg', 'Thesis abstract', [693, 85, 1029, 519], 1], ['w-tsunami.mp4', 'Worst case scenario (Mw = 8.8)', [1052, 174, 1386, 329], 1], ['w-scenario-2.png', 'Inundation by scenario', [1036, 337, 1410, 420], 1],
+      ['w-villages-2.png', '10 Villages with the Largest Inundation Areas', [1036, 455, 1410, 677], 1], ['w-inundation.jpg', 'Tsunami inundation map in Cilacap Regency', [693, 527, 1029, 765], 1]],
     texts: [['Worst case scenario (Mw = 8.8)', [1036, 140, 1410, 170]], ['10 Villages with the Largest Inundation Areas', [1036, 414, 1410, 442]]],
     lines: 'M1052 329L1036 337M1386 329L1410 337' },
   { id: 'carbon-trading', duration: 'January 2024 - March 2024', title: 'Carbon Trading Calculation', org: 'National Student Scientific Festival', cover: 'w-p-gomagis.jpg',
@@ -81,7 +81,7 @@ const PROJECTS = [
       'Collected mangrove DBH data and drone imagery in Mundu, Cirebon, to validate carbon stock estimates and mangrove ecosystem coverage.'],
     skills: ['Mangrove Carbon Stock Calculation', 'Spatial Analysis', 'Machine Learning', 'Blue Carbon Field Survey'],
     tools: ['Google Earth Engine', 'ArcGIS', 'QGIS', 'Ms Excel', 'Canva'],
-    media: [['w-projected-area.jpg', 'Projected mangrove area, 2025 to 2050', [784, 97, 1395, 370], 1], ['w-abs-geomapan.jpg', 'Paper abstract', [794, 414, 1063, 715], 1], ['w-carbon-chart.jpg', 'Projected mangrove vegetation carbon stock, 1990 to 2050', [1081, 381, 1395, 567], 1], ['w-pkm-team.jpg', 'Project team', [1081, 575, 1395, 753]]] },
+    media: [['w-projected-area-2.png', 'Projected mangrove area, 2025 to 2050', [784, 97, 1395, 370], 1], ['w-abs-geomapan.jpg', 'Paper abstract', [794, 414, 1063, 715], 1], ['w-carbon-chart.jpg', 'Projected mangrove vegetation carbon stock, 1990 to 2050', [1081, 381, 1395, 567], 1], ['w-pkm-team.jpg', 'Project team', [1081, 575, 1395, 753]]] },
   { id: 'water-quality', duration: 'September 2025', title: 'Marine Water Quality Survey', org: 'Freelance Project', cover: 'w-p-secchi.jpg',
     desc: 'Monitoring marine water quality in Jakarta Bay to evaluate anthropogenic impacts and provide science-based decision making.',
     lead: 'Jakarta Bay Water Quality Monitoring in Collaboration with the Jakarta Environmental Agency',

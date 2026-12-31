@@ -5,6 +5,7 @@
    ============================================================ */
 const EMAIL  = 'anisrfinn@gmail.com';
 const CV_URL = 'files/CV-Anis-Salsabila-Arifin.pdf';
+const CV_EUROPASS = '';   // isi 'files/CV-Europass-Anis-Salsabila-Arifin.pdf' setelah filenya ada di folder files; kosong = tombol tidak tampil
 const STORY  = '';   // isi kotak "Background story" (di desain Canva masih kosong)
 
 const EXPERIENCE = [
@@ -20,7 +21,7 @@ const EXPERIENCE = [
     points: ['Developed a 20-year coastal inundation model for the North Java coastline using spatial analysis to assess aquaculture pond viability under extreme events and land subsidence.',
       'Collected marine water quality and hydro-oceanographic data through field survey for environmental baseline assessment.',
       'Delivered an environmental impact assessment report for aquaculture pond revitalization by analyzing over 15 environmental, met-ocean, and coastal vulnerability parameters.',
-      'Completed environmental baseline, environmental management and monitoring plans through collaboration with over 5 multidisciplinary teams and stakeholders.'],
+      'Completed environmental baseline, environmental management and monitoring plans through collaboration with over 5 multidisciplinary teams and stakeholders.'],
     skills: ['Spatial Analysis', 'Multi-Stakeholder Collaboration', 'Policy Design'],
     tools: ['Python', 'ArcGIS', 'Ocean Data View', 'Google Colab', 'Ms Excel', 'Canva', 'Ms Word'],
     media: [['w-rose.jpg', 'Surface current rose at stationary point', [801, 51, 1052, 335], 1], ['w-lapi-inundation.jpg', 'Coastal inundation depth map', [1065, 51, 1368, 335], 1],
@@ -47,7 +48,7 @@ const EXPERIENCE = [
 ];
 
 const PROJECTS = [
-  { id: 'tsunami', title: 'Tsunami Hazard Assessment', org: 'Bachelor’s Final Project', cover: 'w-p-tsunami.jpg',
+  { id: 'tsunami', duration: 'December 2024 - July 2025', title: 'Tsunami Hazard Assessment', org: 'Bachelor’s Final Project', cover: 'w-p-tsunami.jpg',
     desc: 'Analyzed tsunami generation processes and potential inundation in Cilacap Regency using 2D numerical modeling.',
     lead: 'Tsunami Hazard Study in Cilacap Based on the 2006 Pangandaran Tsunami History and Earthquakes on the Java Megathrust Subduction Zone',
     points: ['Reviewed literature on earthquake parameters responsible for generating the 2006 Pangandaran tsunami.',
@@ -58,8 +59,9 @@ const PROJECTS = [
     tools: ['COMCOT', 'Matlab', 'ArcGIS', 'Global Mapper', 'QGIS', 'Ms Excel', 'Canva'],
     media: [['w-abs-tsunami.jpg', 'Thesis abstract', [693, 85, 1029, 519], 1], ['w-tsunami.mp4', 'Worst case scenario (Mw = 8.8)', [1052, 174, 1386, 329], 1], ['w-scenario.jpg', 'Inundation by scenario', [1036, 337, 1410, 420], 1],
       ['w-villages.jpg', '10 Villages with the Largest Inundation Areas', [1036, 455, 1410, 677], 1], ['w-inundation.jpg', 'Tsunami inundation map in Cilacap Regency', [693, 527, 1029, 765], 1]],
-    texts: [['Worst case scenario (Mw = 8.8)', [1036, 140, 1410, 170]], ['10 Villages with the Largest Inundation Areas', [1026, 424, 1420, 452]]] },
-  { id: 'carbon-trading', title: 'Carbon Trading Calculation', org: 'National Student Scientific Festival', cover: 'w-p-gomagis.jpg',
+    texts: [['Worst case scenario (Mw = 8.8)', [1036, 140, 1410, 170]], ['10 Villages with the Largest Inundation Areas', [1036, 414, 1410, 442]]],
+    lines: 'M1052 329L1036 337M1386 329L1410 337' },
+  { id: 'carbon-trading', duration: 'January 2024 - March 2024', title: 'Carbon Trading Calculation', org: 'National Student Scientific Festival', cover: 'w-p-gomagis.jpg',
     desc: 'Calculated carbon stocks in mangrove ecosystems and estimated their economic benefits through carbon trading.',
     lead: 'GO-MAGIS: GIS Website for Monitoring Carbon Stock from Mangrove Areas to Support Carbon Trading',
     award: 'Won 3rd Place, Best Paper, and Favorite Exhibition Booth Awards',
@@ -70,7 +72,7 @@ const PROJECTS = [
     skills: ['Mangrove Carbon Stock Calculation', 'Spatial Analysis', 'Science Communication', 'Carbon Trading Profit Estimation'],
     tools: ['Google Earth Engine', 'ArcGIS', 'QGIS', 'Ms Excel', 'Canva', 'ArcGIS Online'],
     media: [['w-gom-product.jpg', 'GO-MAGIS website', [831, 108, 1325, 340]], ['w-gom-gee.jpg', 'Google Earth Engine processing', [831, 348, 1325, 578]], ['w-p-gomagis.jpg', 'Exhibition booth', [765, 586, 1029, 785]], ['w-gom-table.jpg', 'Calculation results of carbon sequestration capacity and selling price', [1038, 586, 1404, 738], 1]] },
-  { id: 'forecasting', title: 'Mangrove Carbon Stock Forecasting', org: 'Student Creativity Program', cover: 'w-p-mangrove.jpg',
+  { id: 'forecasting', duration: 'February 2024 - June 2024', title: 'Mangrove Carbon Stock Forecasting', org: 'Student Creativity Program', cover: 'w-p-mangrove.jpg',
     desc: 'Forecasting Mangrove Ecosystem Area and Carbon Stocks to 2050 Using Machine Learning',
     lead: 'GEOMAPAN: Analysis of Carbon Stock Dynamics in Mangrove Areas in Cirebon Regency and City Using Remote Sensing Data and Machine Learning Implementation',
     award: 'Secured research funding from Ministry of Education of Indonesia',
@@ -80,7 +82,7 @@ const PROJECTS = [
     skills: ['Mangrove Carbon Stock Calculation', 'Spatial Analysis', 'Machine Learning', 'Blue Carbon Field Survey'],
     tools: ['Google Earth Engine', 'ArcGIS', 'QGIS', 'Ms Excel', 'Canva'],
     media: [['w-projected-area.jpg', 'Projected mangrove area, 2025 to 2050', [784, 97, 1395, 370], 1], ['w-abs-geomapan.jpg', 'Paper abstract', [794, 414, 1063, 715], 1], ['w-carbon-chart.jpg', 'Projected mangrove vegetation carbon stock, 1990 to 2050', [1081, 381, 1395, 567], 1], ['w-pkm-team.jpg', 'Project team', [1081, 575, 1395, 753]]] },
-  { id: 'water-quality', title: 'Marine Water Quality Survey', org: 'Freelance Project', cover: 'w-p-secchi.jpg',
+  { id: 'water-quality', duration: 'September 2025', title: 'Marine Water Quality Survey', org: 'Freelance Project', cover: 'w-p-secchi.jpg',
     desc: 'Monitoring marine water quality in Jakarta Bay to evaluate anthropogenic impacts and provide science-based decision making.',
     lead: 'Jakarta Bay Water Quality Monitoring in Collaboration with the Jakarta Environmental Agency',
     points: ['Conducted marine water quality and hydro-oceanographic monitoring across over 15 stations to evaluate anthropogenic stress.',
@@ -88,7 +90,7 @@ const PROJECTS = [
     skills: ['Water Quality Sampling', 'Survey Planning', 'Teamwork'],
     tools: ['Secchi Disk', 'Water Quality Meter (WQM) Lutron', 'CTD Valeport', 'Hanna pH meter', 'Current Meter', 'Grab Sampler'],
     media: [['w-wq-sampler.jpg', 'Sediment sampling', [744, 202, 1065, 417]], ['w-p-secchi.jpg', 'Secchi disk measurement', [1086, 202, 1410, 417]], ['w-wq-meter.jpg', 'Water quality measurement', [897, 427, 1188, 647]]] },
-  { id: 'blue-carbon', title: 'Blue Carbon Sampling', org: 'Freelance Project', cover: 'w-p-sampling.jpg', outline: true,
+  { id: 'blue-carbon', duration: 'January 2024', title: 'Blue Carbon Sampling', org: 'Freelance Project', cover: 'w-p-sampling.jpg', outline: true,
     desc: 'Field data collection of mangrove ecosystems and sediments to quantify carbon stock.',
     lead: 'Mangrove Carbon Stock Field Sampling in Collaboration with Marine Technology Cooperation Research Center (MTCRC)',
     points: ['Performed a mangrove ecosystem survey to assess environmental characteristics, community structure, and estimate mangrove carbon stock in biomass and sediment.',
@@ -104,7 +106,7 @@ const ACTIVITIES = [
     points: ['Selected as one of 14 Young Explorers for sailing from Singapore to Timor-Leste, participating in activities focused on ocean exploration, science, engineering, and media.',
       'Enhanced leadership, communication, and teamwork skills through collaborative workshops and project-based activities with participants from diverse backgrounds.',
       'Contributed to community awareness efforts by promoting ocean literacy and encouraging youth participation in environmental action.'],
-    highlight: ['Science Communication', 'Project Design', 'Marine Research', 'Intercultural Collaboration'], docs: ['w-ox-1.jpg', 'w-ox-2.jpg', 'w-ox-3.jpg', 'w-ox-4.jpg', 'w-ox-5.jpg', 'w-ox-6.jpg'] },
+    highlight: ['Science Communication', 'Project Design', 'Marine Research', 'Intercultural Collaboration'], docs: ['w-ox-1.jpg', 'w-ox-2.jpg', 'w-ox-3.jpg', 'w-ox-4.jpg', 'w-ox-5.jpg', 'w-ox-6.mp4'] },
   { title: 'Oceanography Student Association', cover: 'w-c-osa.jpg', desc: 'Oceanography goes beyond the classroom. Through the Student Association, Anis explored marine issues through discussions, developed leadership skills, and prepared for her professional career.',
     points: ['Led 2 divisions with 12 members to achieve organizational goals through strategic planning and program evaluation.',
       'Collaborated with more than 10 external partners as speakers for a leadership capacity-building program.',
